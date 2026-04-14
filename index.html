@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo-Item Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <article class="todo-card" data-testid="test-todo-card">
+            <div class="card-header">
+                <h2 data-testid="test-todo-title">Joshua Todo Card</h2>
+                <span class="priority-badge" data-testid="test-todo-priority" aria-label="Priority: High">🔴 High</span>
+            </div>
+
+            <p data-testid="test-todo-description">A fully Accessible todo item card with time remaining update.</p>
+
+            <div class="due-section">
+                <time datetime="2026-04-16T18:00:00+01:00" class="due-date" data-testid="test-todo-due-date">
+                    Due April 16, 2026
+                </time>
+                <time class="time-remaining" data-testid="test-todo-time-remaining">
+                    Calculating . . . !
+                </time>
+            </div>
+
+            <div class="status-section">
+                <span data-testid="test-todo-status">Pending</span>
+            </div>
+
+            <div class="checkbox-wrapper">
+                <input type="checkbox" id="complete-toggle" data-testid="test-todo-complete-toggle">
+                <label for="complete-toggle">Mark as completed</label>
+            </div>
+
+            <div class="tags-section">
+                <span class="tags-label">Tags:</span>
+                <ul class="tags-list" role="list" data-testid="test-todo-tags">
+                    <li class="tag">Work</li>
+                    <li class="tag">Study</li>
+                    <li class="tag">Design</li>
+                </ul>
+            </div>
+
+            <div class="actions">
+                <button class="btn edit-btn" data-testid="test-todo-edit-button">Edit</button>
+                <button class="btn delete-btn" data-testid="test-todo-delete-button">Delete</button>
+            </div>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
